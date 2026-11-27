@@ -1,0 +1,7 @@
+# Scratch files from the Service Call Desk sync (hold tenant contact details). Never commit.
+run/
+tools/
+scd_run/
+listing/
+scd_sync.py
+*.json
