@@ -5,3 +5,7 @@ scd_run/
 listing/
 scd_sync.py
 *.json
+check/
+prev/
+listing_desk/
+dir_raw.txt
